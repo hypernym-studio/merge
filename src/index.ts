@@ -1,5 +1,5 @@
 import { isObject, isArray, isUndefined, isNull } from '@hypernym/utils'
-import type { MergeSource, MergeOptions, Merge } from './types'
+import type { MergeSource, MergeOptions, Merge } from './types.ts'
 
 /**
  * Type-safe deep merge utility.

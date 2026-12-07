@@ -42,9 +42,8 @@ type ArrayValue<
   O extends MergeOptions,
 > = O['rules'] extends { array: 'override' }
   ? LastSource<T, K>
-  :
-      | MergeArray<Extract<AllSources<T, K>, any[]>>[]
-      | Exclude<LastSource<T, K>, any[]>
+  : | MergeArray<Extract<AllSources<T, K>, any[]>>[]
+    | Exclude<LastSource<T, K>, any[]>
 
 type BuildTuple<L extends number, T extends any[] = []> = T['length'] extends L
   ? T
@@ -177,7 +176,7 @@ export interface MergeOptions {
    *
    * @default undefined
    */
-  rules?: MergeRules
+  rules?: MergeRules | undefined
   /**
    * Specifies the maximum recursion depth when merging nested objects.
    *
@@ -196,4 +195,4 @@ export interface MergeOptions {
   depth?: number
 }
 
-export * from './'
+export * from './index.ts'
