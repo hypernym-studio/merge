@@ -4,11 +4,11 @@
 
 <p align="center">
   <a href="https://github.com/hypernym-studio/merge">Repository</a>
-  <span>✦</span>
+  <span>|</span>
   <a href="https://www.npmjs.com/package/@hypernym/merge">Package</a>
-  <span>✦</span>
+  <span>|</span>
   <a href="https://github.com/hypernym-studio/merge/releases">Releases</a>
-  <span>✦</span>
+  <span>|</span>
   <a href="https://github.com/hypernym-studio/merge/discussions">Discussions</a>
 </p>
 
@@ -16,39 +16,35 @@
 
 <pre align="center">pnpm add @hypernym/merge</pre>
 
+<p align="center">
+  <sub>Size: <code>~0.57 KB</code> min, <code>~0.36 KB</code> gzip</sub>
+</p>
+
 <br>
 
 ## Features
 
-- Free & Open Source
-- Ultra-lightweight
+- Ultra Lightweight
+- Framework Independent
 - Written in TypeScript
+- Built-in Type Declarations
 - No External Dependencies
-- Extremely Easy to Use
 - API-Friendly
-
-<blockquote>
-  <sub><strong>Package size</strong>: <code>~553 B</code> minified, <code>~361 B</code> gzip</sub>
-</blockquote>
 
 ## Core Concepts
 
-- **Deep-merge**: Recursively combines multiple objects into a unified result.
-- **Type-safe**: Automatically infers types from all specified sources.
-- **Merge Rules**: Offers precise control over merging strategies.
-- **Depth Limit**: Provides maximum recursion depth when merging nested objects.
+- **Deep-merge** - Recursively combines multiple objects into a unified result.
+- **Type-safe** - Automatically infers types from all specified sources.
+- **Merge Rules** - Offers precise control over merging strategies.
+- **Depth Limit** - Provides maximum recursion depth when merging nested objects.
 
 ## Installation
 
-Install `@hypernym/merge` package:
-
 ```sh
-# via pnpm
 pnpm add @hypernym/merge
 ```
 
 ```sh
-# via npm
 npm install @hypernym/merge
 ```
 
@@ -260,8 +256,6 @@ Merge<[{ a: number }, { a: null }], { rules: { null: 'skip' } }> // => { a: numb
 
 ## Options
 
-All options are documented with descriptions and examples so autocompletion will be offered as you type. Simply hover over the property and see what it does in the quick info tooltip.
-
 ### rules
 
 - Type: `object`
@@ -340,6 +334,8 @@ const resultDepth = merge([A, B], { depth: 3 })
 
 ## License
 
-Developed in 🇭🇷 Croatia, © Hypernym Studio.
+Developed in 🇭🇷 Croatia.
 
-Released under the [MIT](LICENSE.txt) license.
+Copyright © Ivo Dolenc.
+
+Licensed under the [MIT](LICENSE.txt) License.
