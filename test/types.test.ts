@@ -1,5 +1,5 @@
-import type { Merge } from '@/types'
 import { describe, test, expectTypeOf } from 'vitest'
+import type { Merge } from '../src/types.ts'
 
 describe('Merge Types', () => {
   test('should override values correctly', () => {

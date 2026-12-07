@@ -1,5 +1,5 @@
-import { merge } from '@'
 import { describe, test, expect } from 'vitest'
+import { merge } from '../src/index.ts'
 
 describe('Merge', () => {
   const A = {
