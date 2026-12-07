@@ -1,7 +1,7 @@
 {
   "name": "@hypernym/merge",
   "version": "0.3.7",
-  "author": "Hypernym Studio",
+  "author": "Ivo Dolenc",
   "description": "Type-safe deep merge utility.",
   "license": "MIT",
   "repository": {
@@ -36,17 +36,20 @@
     "types"
   ],
   "scripts": {
-    "dev": "bun --watch playground/merge.ts",
+    "dev": "node --watch playground/merge.ts",
     "build": "hyperbundler",
     "lint": "oxlint",
     "format": "oxfmt",
     "test": "vitest -c test/vitest.config.ts",
     "generate:changelog": "hyperchangelog",
+    "show-size:min": "wc -c < dist/index.min.js | awk '{printf \"min dist/index.min.js %.2f KB\\n\", $1/1024}'",
+    "show-size:gzip": "gzip -c dist/index.min.js | wc -c | awk '{printf \"gzip dist/index.min.js %.2f KB\\n\", $1/1024}'",
+    "show-size": "pnpm --silent show-size:min && pnpm --silent show-size:gzip",
     "prepublishOnly": "pnpm run build"
   },
   "peerDependencies": {
-    "@types/node": ">=20.0.0",
-    "typescript": ">=5.0.0"
+    "@types/node": ">=24.0.0",
+    "typescript": ">=6.0.0"
   },
   "peerDependenciesMeta": {
     "@types/node": {
@@ -57,15 +60,16 @@
     }
   },
   "devDependencies": {
-    "@hypernym/bundler": "^0.32.1",
-    "@hypernym/changelog": "^0.1.1",
-    "@hypernym/oxlint-config": "^0.1.0",
-    "@hypernym/tsconfig": "^2.7.0",
-    "@hypernym/utils": "^3.4.8",
-    "@types/node": "^25.5.0",
-    "oxfmt": "^0.42.0",
-    "oxlint": "^1.57.0",
-    "typescript": "^5.9.3",
-    "vitest": "^4.1.2"
+    "@hypernym/bundler": "^0.40.1",
+    "@hypernym/changelog": "^0.10.1",
+    "@hypernym/oxfmt-config": "^0.10.0",
+    "@hypernym/oxlint-config": "^0.10.0",
+    "@hypernym/tsconfig": "^3.1.0",
+    "@hypernym/utils": "^4.0.0",
+    "@types/node": "^26.6.11",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
   }
 }
