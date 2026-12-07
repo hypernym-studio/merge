@@ -1,6 +1,6 @@
 {
   "name": "@hypernym/merge",
-  "version": "0.3.7",
+  "version": "0.10.0",
   "author": "Ivo Dolenc",
   "description": "Type-safe deep merge utility.",
   "license": "MIT",
