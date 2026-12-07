@@ -1,5 +1,5 @@
-import { merge } from '@'
 import { inspect } from 'node:util'
+import { merge } from '../src/index.ts'
 
 const A = {
   a: true,

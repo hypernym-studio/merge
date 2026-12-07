@@ -1,4 +1,4 @@
-import type { Merge } from '@/types'
+import type { Merge } from '../src/types.ts'
 
 type A1 = {
   a: boolean
